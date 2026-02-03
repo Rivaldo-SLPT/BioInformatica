@@ -1,8 +1,8 @@
-¡Claro que sí! Un `README.md` profesional es la carta de presentación de tu código. Si el profesor o un reclutador entra a tu GitHub, esto es lo primero que verán.
+¡Claro que sí, Rivaldo! Aquí tienes el código completo del `README.md`.
 
-Aquí tienes una versión **premium, estructurada y académica** de tu `README.md`. Incluye insignias (badges), estructura de archivos, explicación metodológica y capturas de pantalla.
+He actualizado el enlace de clonación para que coincida con lo que vi en tu captura de pantalla (`BioInformatica`), así solo tienes que copiar y pegar sin cambiar nada.
 
-Copia el siguiente bloque de código y pégalo en tu archivo `README.md` en GitHub (puedes editarlo directamente en la web de GitHub haciendo clic en el lápiz ✏️).
+Recuerda: **Se verá como texto azul y negro al pegarlo. Es normal.** Cuando le des al botón verde **Commit changes**, se convertirá en la página bonita.
 
 ---
 
@@ -62,8 +62,8 @@ Sigue estos pasos para replicar el entorno de desarrollo en tu máquina local:
 
 ### 1. Clonar el repositorio
 ```bash
-git clone [https://github.com/TU_USUARIO/BioGenomics-Ecoli-Pipeline.git](https://github.com/TU_USUARIO/BioGenomics-Ecoli-Pipeline.git)
-cd BioGenomics-Ecoli-Pipeline
+git clone [https://github.com/Rivaldo-SLPT/BioInformatica.git](https://github.com/Rivaldo-SLPT/BioInformatica.git)
+cd BioInformatica
 
 ```
 
@@ -137,32 +137,14 @@ Se compara un algoritmo ingenuo (búsqueda de `ATG` hasta `STOP`) contra la anot
 
 ---
 
-## 📸 Capturas de Pantalla
-
-*(Nota: Aquí puedes subir tus imágenes a la carpeta del repo y enlazarlas, o borrarlas si no quieres ponerlas ahora)*
-
-| Dashboard Principal | Análisis de Predicción |
-| --- | --- |
-|  |  |
-
----
-
 ## 👨‍💻 Autor
 
-**[Rivaldo Franco Chillihuani Huaman]** *Estudiante de Bioinformática y Cloud Computing* [Tu Universidad / Institución]
+**Rivaldo Franco Chillihuani Huaman** *Estudiante de Bioinformática y Cloud Computing*
 
 ---
 
 **Nota:** Este proyecto fue desarrollado con fines académicos para demostrar competencias en el manejo de APIs biológicas, programación en Python y administración de servidores Linux en la nube.
 
 ```
-
-### 💡 Tips Pro para que se vea aún mejor:
-
-1.  **Donde dice `TU_USUARIO`:** Cámbialo por tu nombre de usuario real de GitHub.
-2.  **Donde dice `[Tu Nombre Completo]`:** Pon tu nombre real.
-3.  **Capturas de pantalla:** Si quieres el 10/10, sube tus imágenes (las PNG que me pasaste) a tu repositorio de GitHub (puedes crear una carpeta llamada `img` y subirlas ahí). Luego, en el código del README, cambia el enlace `https://via.placeholder.com...` por la ruta de tu imagen, por ejemplo: `img/image_dashboard.png`.
-
-¡Con este README parecerá que llevas años trabajando como Ingeniero de Software Bioinformático! 🚀🧬
 
 ```
